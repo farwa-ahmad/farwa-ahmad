@@ -8,7 +8,3 @@ and worked on code-quality programs for large language models.
 
 ## Current work
 
-
-## Elsewhere
-
-[LinkedIn](https://www.linkedin.com/in/farwa-ahmad/) · [Portfolio](YOUR_PORTFOLIO_URL) · [Email](mailto:ahmadfarwa55@gmail.com)
